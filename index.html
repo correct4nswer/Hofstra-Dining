@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pride Dining</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <!-- Embedded fork & knife inside yellow circle -->
+      <svg class="logo" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+        <circle cx="60" cy="60" r="56" fill="#FFC72C" />
+        <!-- Fork -->
+        <g transform="translate(35,20)" fill="#003DA5">
+          <rect x="8" y="30" width="6" height="50" rx="3"></rect>
+          <rect x="0" y="0" width="4" height="30" rx="2"></rect>
+          <rect x="6" y="0" width="4" height="30" rx="2"></rect>
+          <rect x="12" y="0" width="4" height="30" rx="2"></rect>
+        </g>
+        <!-- Knife -->
+        <g transform="translate(70,16)" fill="#003DA5">
+          <rect x="4" y="35" width="6" height="45" rx="3"></rect>
+          <path d="M7 0 C20 18, 20 26, 7 36 L7 0 Z"></path>
+        </g>
+      </svg>
+      <h1>Pride Dining</h1>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="list" class="card-grid" aria-live="polite"></div>
+  </main>
+
+  <footer class="footer">
+    <p>Tip: allow location to see distances in miles • Updates daily</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
